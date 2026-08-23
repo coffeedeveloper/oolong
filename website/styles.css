@@ -53,6 +53,7 @@ a {
 img {
   display: block;
   max-width: 100%;
+  height: auto;
 }
 
 .shell {
@@ -253,7 +254,8 @@ img {
   margin-bottom: 26px;
 }
 
-.eyebrow span {
+.eyebrow > span:first-child {
+  flex: 0 0 28px;
   width: 28px;
   height: 1px;
   background: var(--copper);
@@ -366,6 +368,10 @@ img {
   z-index: 2;
   width: 108%;
   transform: rotate(1.25deg);
+}
+
+.app-shot-main img {
+  width: 100%;
 }
 
 .context-chip {
@@ -874,8 +880,11 @@ kbd {
 }
 
 html[data-language="zh"] .hero h1 {
-  line-height: 1.02;
-  letter-spacing: -0.045em;
+  max-width: none;
+  font-size: clamp(3.5rem, 4.7vw, 5.25rem);
+  line-height: 1.08;
+  letter-spacing: -0.05em;
+  white-space: nowrap;
 }
 
 html[data-language="zh"] .section-heading h2,
@@ -885,6 +894,7 @@ html[data-language="zh"] .final-cta h2,
 html[data-language="zh"] .feature-copy h3 {
   line-height: 1.12;
   letter-spacing: -0.04em;
+  text-wrap: balance;
 }
 
 html[data-language="zh"] .hero-intro,
@@ -967,6 +977,10 @@ html[data-language="zh"] .privacy-copy > p:not(.kicker) {
 
   .hero h1 {
     font-size: clamp(3.7rem, 17vw, 5.2rem);
+  }
+
+  html[data-language="zh"] .hero h1 {
+    font-size: clamp(2.75rem, 13.5vw, 4rem);
   }
 
   .hero-intro {

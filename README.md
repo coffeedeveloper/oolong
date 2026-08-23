@@ -1,22 +1,26 @@
-# oolong
-
 <p align="center">
   <img src="assets/icon.png" width="96" alt="oolong app icon" />
 </p>
 
+<h1 align="center">oolong</h1>
+
+<p align="center"><strong>Your words, steeped to clarity.</strong></p>
+
 <p align="center">
-  A focused macOS desktop client for translating, rewriting, and transforming short text with locally installed Codex, Claude, or Cursor CLIs.
+  A focused macOS workspace for translation, rewriting, and repeatable text actions—powered by Codex, Claude, or Cursor CLI on your Mac.
 </p>
 
 <p align="center">
-  <a href="https://github.com/coffeedeveloper/oolong/releases/latest"><strong>Download the latest release</strong></a>
+  <a href="https://coffeedeveloper.github.io/oolong/"><strong>Product website</strong></a>
   ·
-  <a href="https://coffeedeveloper.github.io/oolong/">Website</a>
+  <a href="https://github.com/coffeedeveloper/oolong/releases/latest">Download the latest release</a>
   ·
   <a href="RELEASE.md">Release notes</a>
 </p>
 
-oolong provides a native workspace for repeatable text actions: choose a context, enter text, run the configured provider, review the result, and copy it. It has no hosted oolong backend; the Electron main process invokes the provider CLI installed and authenticated on your Mac.
+**Website:** [coffeedeveloper.github.io/oolong](https://coffeedeveloper.github.io/oolong/)
+
+oolong turns the short text tasks you repeat every day into reusable contexts. Choose an action, enter text, run your locally authenticated provider, review the result, and copy it—without an oolong account or hosted backend.
 
 ![oolong history detail showing a translated result](docs/images/main.png)
 
